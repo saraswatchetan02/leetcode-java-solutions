@@ -1,6 +1,6 @@
 class Solution {
     public boolean isPalindrome(int x) {
-      int rem = 0;
+       int rem = 0;
         int rev = 0;
         int original = x;
         while (x > 0) {
@@ -12,6 +12,6 @@ class Solution {
             return true;
         } else {
             return false;
-        }  
+        }   
     }
 }
